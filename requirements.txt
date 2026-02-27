@@ -1,0 +1,13 @@
+roboflow
+ultralytics
+opencv-python
+numpy
+matplotlib
+scikit-learn
+seaborn
+librosa
+soundfile
+scipy
+tensorflow>=2.12.0
+tensorflow-hub
+pygame
